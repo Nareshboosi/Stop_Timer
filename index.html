@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stop Timer</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: "Poppins", sans-serif;
+
+        /* Light soft gradient background */
+        background: linear-gradient(135deg, #f8f9fa, #e8eaf6, #e3f2fd);
+    }
+
+    .container {
+        text-align: center;
+        background: white;
+        padding: 45px;
+        border-radius: 18px;
+
+        /* Soft shadow for visibility */
+        box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        width: 330px;
+        border: 1px solid #e0e0e0;
+    }
+
+    h1 {
+        font-size: 32px;
+        margin-bottom: 20px;
+        color: #3f51b5;
+        font-weight: 600;
+    }
+
+    #timer {
+        font-size: 52px;
+        font-weight: bold;
+        margin: 25px 0;
+        color: #1e88e5;
+
+        /* Soft glow around numbers */
+        text-shadow: 0 0 8px rgba(30,136,229,0.5);
+    }
+
+    button {
+        padding: 12px 22px;
+        margin: 10px;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: 0.25s ease;
+
+        /* Light button shadow */
+        box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    /* Light attractive button colors */
+
+    #startBtn {
+        background: #4caf50;
+        color: white;
+    }
+    #startBtn:hover {
+        background: #66bb6a;
+        transform: scale(1.05);
+    }
+
+    #resetBtn {
+        background: #ffca28;
+        color: black;
+    }
+    #resetBtn:hover {
+        background: #ffd54f;
+        transform: scale(1.05);
+    }
+
+    #stopBtn {
+        background: #e53935;
+        color: white;
+    }
+    #stopBtn:hover {
+        background: #ef5350;
+        transform: scale(1.05);
+    }
+</style>
+
+
+</head>
+<body>
+
+    <div class="container">
+        <h1>Stop-Timer</h1>
+        <p id="timer">00:00</p>
+
+        <div>
+            <button id="startBtn">START</button>
+            <button id="resetBtn">RESET</button>
+            <button id="stopBtn">STOP</button>
+        </div>
+    </div>
+
+    <script src="iindex.js"></script>
+
+</body>
+</html>
