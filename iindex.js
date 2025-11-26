@@ -5,6 +5,7 @@ let timer=document.getElementById("timer");
 
 let seconds=0
 let minitues=0
+let hours=0
 let time
 let is_timeout=false
 startBtn.onclick=()=>{
@@ -24,12 +25,16 @@ startBtn.onclick=()=>{
             seconds=0
        
         }
+        if(minitues==60){
+            hours++
+            minitues=0
+        }
         // console.log(minitues+":"+seconds)
        
-    timer.textContent=(minitues<10?'0'+minitues:minitues)+":"+(seconds<10?'0'+seconds:seconds);
+    timer.textContent=(hours<10?'0'+hours:hours)+":"+(minitues<10?'0'+minitues:minitues)+":"+(seconds<10?'0'+seconds:seconds);
         
 
-    },1000)
+    },1)
 
 }
 
@@ -37,7 +42,7 @@ resetBtn.onclick=()=>{
    clearInterval(time)
    minitues=0
    seconds=0
-   timer.textContent="00:00"
+   timer.textContent="00:00:00"
    is_timeout=false
 }
 
