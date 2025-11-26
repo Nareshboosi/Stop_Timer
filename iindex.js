@@ -34,7 +34,7 @@ startBtn.onclick=()=>{
     timer.textContent=(hours<10?'0'+hours:hours)+":"+(minitues<10?'0'+minitues:minitues)+":"+(seconds<10?'0'+seconds:seconds);
         
 
-    },1)
+    },1000)
 
 }
 
